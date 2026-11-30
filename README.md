@@ -40,7 +40,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-No external services required: the entire monitoring dashboard runs from this Clojure repo (35 files). Top-level layout: `resources/`, `src/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
+No external services required: the entire monitoring dashboard runs from this Clojure repo (27 files). Top-level layout: `resources/`, `src/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
 
 ## Usage guide
 
